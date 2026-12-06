@@ -2,10 +2,10 @@ package CoreEngine;
 
 
 /**
- * Book 클래스의 설명을 작성하세요.
+ * 도서관의 책 한 권을 나타내는 클래스. 도서 ID, 제목, 저자, 대출 여부 저장.
  *
- * @author (작성자 이름)
- * @version (버전 번호 또는 작성한 날짜)
+ * @author (2025320012 박현서, 2025957111 김가희)
+ * @version (2026.12.06)
  */
 public class Book
 {

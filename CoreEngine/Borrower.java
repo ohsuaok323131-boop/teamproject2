@@ -2,10 +2,10 @@ package CoreEngine;
 
 
 /**
- * Borrower 클래스의 설명을 작성하세요.
+ * 도서관 이용자 한 명을 나타내는 클래스. 이용자 ID, 이름, 현재 빌린 책의 수를 저장.
  *
- * @author (작성자 이름)
- * @version (버전 번호 또는 작성한 날짜)
+ * @author (2025320012 박현서, 2025957111 김가희)
+ * @version (2026.12.06)
  */
 public class Borrower
 {
@@ -59,7 +59,7 @@ public class Borrower
     /**
      * 빌린 책의 수를 바꾼다
      *
-     * @param    새 책의 수
+     * @param loanCount 새 책의 수
      */
     public void setLoanCount(int loanCount)
     {

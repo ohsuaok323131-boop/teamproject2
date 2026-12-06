@@ -2,10 +2,10 @@ package CoreEngine;
 import java.util.*;
 
 /**
- * Library 클래스의 설명을 작성하세요.
+ * 도서관 전체를 관리하는 클래스. 책, 이용자, 대출기록을 저장하고 등록, 대출, 반납, 목록 정렬을 처리.
  *
- * @author (작성자 이름)
- * @version (버전 번호 또는 작성한 날짜)
+ * @author (2025320012 박현서, 2025957111 김가희)
+ * @version (2026.12.06)
  */
 public class Library
 {
