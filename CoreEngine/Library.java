@@ -10,12 +10,12 @@ import java.util.*;
 public class Library
 {
     public static final int MAX_LOANS = 3;
-    
+
     private String name;
     private ArrayList<Book> books;
     private ArrayList<Borrower> borrowers;
     private ArrayList<Loan> loans;
-    
+
     /**
      * Library 클래스의 객체 생성자
      * 
@@ -38,7 +38,7 @@ public class Library
     {
         return name;
     }
-    
+
     /**
      * 이용자를 등록하는데 같은 ID가 이미 있으면 등록하지 않는다
      *
@@ -53,7 +53,7 @@ public class Library
         borrowers.add(borrower);
         return true;
     }
-    
+
     /**
      * ID로 이용자를 찾는다
      *
@@ -70,7 +70,7 @@ public class Library
         }
         return null;
     }
-    
+
     /**
      * 등록된 이용자 목록을 알려준다
      *
@@ -80,7 +80,7 @@ public class Library
     {
         return borrowers;
     }
-    
+
     /**
      * 책을 등록하는데 같은 ID가 이미 있으면 등록하지 않는다
      *
@@ -95,7 +95,7 @@ public class Library
         books.add(book);
         return true;
     }
-    
+
     /**
      * ID로 책을 찾는다
      *
@@ -112,7 +112,7 @@ public class Library
         }
         return null;
     }
-    
+
     /**
      * 등록된 책 목록을 등록한 순서대로ㅡ알려준다
      *
@@ -122,7 +122,7 @@ public class Library
     {
         return books;
     }
-    
+
     /**
      * 대출: 이용자가 책 한 권을 빌린다 (최대 MAX_LOANS권)
      *
@@ -149,14 +149,14 @@ public class Library
         if (borrower.getLoanCount() >= MAX_LOANS) {
             return borrower.getName() + "님은 이미 " + MAX_LOANS + "권을 빌렸습니다.";
         }
-        
+
         book.setLoaned(true);
         borrower.setLoanCount(borrower.getLoanCount() + 1);
         loans.add(new Loan(book, borrower));
 
         return borrower.getName() + "님 대출 완료 (현재 " + borrower.getLoanCount() + "권)";
     }
-    
+
     /**
      * 반납: 빌린 책을 반납한다
      *
@@ -182,7 +182,7 @@ public class Library
 
         return "'" + book.getTitle() + "' 반납 완료 (" + borrower.getName() + "님)";
     }
-    
+
     /**
      * 이미 반납한 옛날 기록은 건너뛰고 지금 대출 중인 기록 하나만 찾는다
      *
@@ -199,9 +199,9 @@ public class Library
         }
         return null;
     }
-    
+
     /**
- * 모든 대출/반납 기록을 알려준다
+     * 모든 대출/반납 기록을 알려준다
      *
      * @return    대출 기록 목록
      */
@@ -209,7 +209,7 @@ public class Library
     {
         return loans;
     }
-    
+
     /**
      * 대출 가능한 책 목록을 알려준다 (도서 ID 오름차순)
      *
@@ -219,7 +219,7 @@ public class Library
     {
         return getSortedBooks(false);
     }
-    
+
     /**
      * 대출 중인 책 목록을 알려준다 (도서 ID 오름차순)
      *
@@ -229,7 +229,7 @@ public class Library
     {
         return getSortedBooks(true);
     }
-    
+
     /**
      * loaned 상태가 같은 책만 골라 도서 ID 오름차순으로 돌려준다
      *
@@ -245,7 +245,7 @@ public class Library
                 ids.add(b.getId());
             }
         }
-        
+
         Collections.sort(ids);
 
         ArrayList<Book> result = new ArrayList<Book>();
