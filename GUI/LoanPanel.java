@@ -38,7 +38,7 @@ public class LoanPanel extends JPanel implements ActionListener
         this.add(userIdLabel);
 
         userIdField = new JTextField(30);
-        userIdField.setBounds(100, 40, 400, 30);
+        userIdField.setBounds(100, 40, 360, 30);
         this.add(userIdField);
 
         JLabel bookIdLabel = new JLabel("책 ID");
@@ -46,7 +46,7 @@ public class LoanPanel extends JPanel implements ActionListener
         this.add(bookIdLabel);
 
         bookIdField = new JTextField(30);
-        bookIdField.setBounds(100, 80, 400, 30);
+        bookIdField.setBounds(100, 80, 360, 30);
         this.add(bookIdField);
 
         loanButton = new JButton("대출");
