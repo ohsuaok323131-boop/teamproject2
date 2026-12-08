@@ -6,9 +6,9 @@ import java.awt.event.*;
 import javax.swing.*;
 
 /**
- * ReturnPanel : 이용자ID와 책ID를 입력받아 "반납" 버튼을 누르면 반납을 처리하고, 결과 메세지를 보여준다. 
+ * ReturnPanel : 책ID를 입력받아 "반납" 버튼을 누르면 반납을 처리하고, 결과 메세지를 보여줌다. 
  *
- * @author (2025320028오수아)
+ * @author (2025320028오수아, 2025957111 김가희)
  * @version (2026.12.07)
  */
 public class ReturnPanel extends JPanel implements ActionListener 
@@ -21,7 +21,7 @@ public class ReturnPanel extends JPanel implements ActionListener
     /**
      * ReturnPanel 클래스의 객체 생성자. 화면에 보일 컴포넌트를 만들어 패널에 붙인다
      *
-     * @param   library  대출을 처리할 도서관
+     * @param   library  반납을 처리할 도서관
      */
     public ReturnPanel(Library library) {
         this.library = library;
@@ -58,7 +58,7 @@ public class ReturnPanel extends JPanel implements ActionListener
      * @param  e  버튼 클릭 이벤트
      */
     public void actionPerformed(ActionEvent e) {
-        String result = library.returnBook(bookIdField.getText());
+        String result = library.returnBook(bookIdField.getText().trim());
         messageLabel.setText(result);          
     }
 }

@@ -9,7 +9,7 @@ import javax.swing.*;
 /**
  * BookPanel : 도서 ID, 제목, 저자를 입력받아 "등록" 버튼을 누르면 신규 서적을 등록하고, 결과 메시지와 등록된 책 목록을 보여준다.
  *
- * @author (2025320012 박현서)
+ * @author (2025320012 박현서, 2025957111 김가희)
  * @version (2026.12.08)
  */
 public class BookPanel extends JPanel implements ActionListener
@@ -32,7 +32,7 @@ public class BookPanel extends JPanel implements ActionListener
         this.setLayout(null);
         this.setBackground(Color.LIGHT_GRAY);
 
-        JLabel title = new JLabel("신규 서적 등록 패널", SwingConstants.CENTER);
+        JLabel title = new JLabel("도서 등록 패널", SwingConstants.CENTER);
         title.setBounds(0, 5, 470, 20);
         this.add(title);
 

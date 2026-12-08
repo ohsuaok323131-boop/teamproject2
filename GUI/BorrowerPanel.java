@@ -9,7 +9,7 @@ import javax.swing.*;
 /**
  * BorrowerPanel : 이용자 ID와 이름을 입력받아 "등록" 버튼을 누르면 신규 이용자를 등록하고, 결과 메시지와 등록된 이용자 목록을 보여준다.
  *
- * @author (2025320012 박현서)
+ * @author (2025320012 박현서, 2025957111 김가희)
  * @version (2026.12.08)
  */
 public class BorrowerPanel extends JPanel implements ActionListener
@@ -31,7 +31,7 @@ public class BorrowerPanel extends JPanel implements ActionListener
         this.setLayout(null);
         this.setBackground(Color.LIGHT_GRAY);
 
-        JLabel title = new JLabel("신규 이용자 등록 패널", SwingConstants.CENTER);
+        JLabel title = new JLabel("이용자 등록 패널", SwingConstants.CENTER);
         title.setBounds(0, 5, 470, 20);
         this.add(title);
 

@@ -8,7 +8,7 @@ import javax.swing.*;
 /**
  * LoanPanel : 이용자ID와 책ID를 입력받아 "대출" 버튼을 누르면 대출을 처리하고, 결과 메세지를 보여준다. 
  *
- * @author (2025320028오수아)
+ * @author (2025320028오수아, 2025957111 김가희)
  * @version (2026.12.07)
  */
 public class LoanPanel extends JPanel implements ActionListener
@@ -67,7 +67,7 @@ public class LoanPanel extends JPanel implements ActionListener
      * @param   e  버튼 클릭 이벤트
      */
     public void actionPerformed(ActionEvent e) {
-        String result = library.borrowBook(userIdField.getText(), bookIdField.getText());
+        String result = library.borrowBook(userIdField.getText(),bookIdField.getText().trim());
         messageLabel.setText(result);         
     }
 }
