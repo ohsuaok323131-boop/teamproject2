@@ -67,7 +67,7 @@ public class LoanPanel extends JPanel implements ActionListener
      * @param   e  버튼 클릭 이벤트
      */
     public void actionPerformed(ActionEvent e) {
-        String result = library.borrowBook(userIdField.getText(),bookIdField.getText().trim());
+        String result=library.borrowBook(userIdField.getText().trim(),bookIdField.getText().trim());
         messageLabel.setText(result);         
     }
 }
