@@ -6,9 +6,9 @@ import java.awt.event.*;
 import javax.swing.*;
 
 /**
- * ReturnPanel : 책ID를 입력받아 "반납" 버튼을 누르면 반납을 처리하고, 결과 메세지를 보여줌다. 
+ * ReturnPanel : 책ID를 입력받아 "반납" 버튼을 누르면 반납을 처리하고, 결과 메세지를 보여준다. 
  *
- * @author (2025320028오수아, 2025957111 김가희)
+ * @author (2025320028 오수아, 2025957111 김가희)
  * @version (2026.12.07)
  */
 public class ReturnPanel extends JPanel implements ActionListener 
